@@ -11,7 +11,7 @@ on:
 
 env:
   REPO_URL: https://github.com/chasey-dev/immortalwrt-mt798x-rebase
-  REPO_BRANCH: master
+  REPO_BRANCH: 25.12
   TZ: Asia/Shanghai
 
 jobs:
