@@ -18,6 +18,9 @@ sed -i 's/192.168.1.1/10.0.0.1/g' package/base-files/files/bin/config_generate
 
 # Modify hostname
 #sed -i 's/OpenWrt/P3TERX-Router/g' package/base-files/files/bin/config_generate
+# 使用 sed 命令注释掉 turboacc-mtk 相关的配置行
+sed -i 's/^CONFIG_PACKAGE_luci-app-turboacc-mtk=y/# CONFIG_PACKAGE_luci-app-turboacc-mtk is not set/' .config
+sed -i 's/^CONFIG_PACKAGE_luci-app-turboacc=y/# CONFIG_PACKAGE_luci-app-turboacc is not set/' .config
 
 # --- 以下为小米 AX3000T 定制配置 ---
 
